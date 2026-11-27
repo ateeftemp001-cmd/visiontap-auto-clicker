@@ -1,0 +1,1 @@
+# visiontap-auto-clicker
